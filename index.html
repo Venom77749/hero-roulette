@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>Рулетка Героев</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #0d0b1a;
+      touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
+      -webkit-tap-highlight-color: transparent; overscroll-behavior: none; }
+    #game { position: fixed; inset: 0; }
+    canvas { display: block; touch-action: none; outline: none; }
+    #boot { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column;
+      color: #ffd66b; font: 20px sans-serif; gap: 14px; pointer-events: none; }
+    #boot .bar { width: 220px; height: 10px; border-radius: 6px; background: #2a2545; overflow: hidden; }
+    #boot .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #ff8a3d, #ffd66b); transition: width .2s; }
+  </style>
+  <script src="/sdk.js"></script>
+</head>
+<body oncontextmenu="return false;">
+  <div id="game"></div>
+  <div id="boot"><div>🔥</div><div class="bar"><i id="bootbar"></i></div></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
